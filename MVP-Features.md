@@ -1,4 +1,4 @@
-#Capstone Features
+# Capstone Features
 ### Listings
 * A user can post a listing for their guitar
 * A user can view that listing in its detail page and throughout category searches
