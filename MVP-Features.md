@@ -10,7 +10,7 @@
 * A user can delete a guitar from their cart
 * A user can adjust the number of guitars they would like to buy
 
-#Post Grad Features
+# Post Grad Features
 ### Product Reviews
 * A user can rate and review a product directly on its detail page
 * A user can view that review on the same page
