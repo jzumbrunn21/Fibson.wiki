@@ -1,3 +1,5 @@
+Colors to be used are: Charcoal Grey, Gold, Black, & White and Red just for Errors
+
 # Splash Page
 ![Screenshot 2023-10-31 170149](https://github.com/jzumbrunn21/Fibson/assets/126112107/397e0a2d-6705-4c82-bdee-7d151399f3c3)
 # All Products/Filtered Products
