@@ -8,7 +8,7 @@
 * As an unauthorized user, I should see all of the details in navigation, but the profile dropdown button will only contain 'log-in' and 'sign up' and there will be no cart icon.
 * Login will take in email and password. Will validate on incorrect data
 * Signup will take in first name, last name, email, password, and password confirmation
-* As an authorized user, the dropdown menu should contain my name, email, a link to create a new product, a manage products page, and a button to sign out. In future editions, I will add a 'Wish List' options to the dropdown menu. The cart icon will be displayed next to the profile dropdown button when a user is authorized properly
+* As an authorized user, the dropdown menu should contain my name, email, a link to create a new product, a manage products page, and a button to sign out. The cart icon will be displayed next to the profile dropdown button when a user is authorized properly
 * I want the navigation bar to have links that direct the user to 'electric', 'acoustic', 'bass', and 'accessories'(if time permits").
 ## Filtered Results
 * There are no differences between an unauthorized or authorized user on this story
@@ -21,13 +21,12 @@
 * The guitar detail page will display the guitars images using a carousel 
 * Price, year, title, make, model, and 'add to cart' will be displayed immediately to the right of the guitar images.
 * Below all of this, there will be a description section.
-* In future editions, the full crud for reviews for a product will sit below the description.
 ## Shopping cart
 * An authorized user can add a product to the shopping cart with a click of the 'add to cart' button in a guitar's detail page
 * A user's shopping cart will display a list of their items. Each will include year, make, model, price, and an image. 
 * The user can adjust how many of each product they would like
 * A user can remove a guitar from their shopping cart
-* Finally a checkout button should display 'Feature coming soon' In future editions, this button will lead the customer to billing and shipping information
+* Finally a checkout button should display 'Feature coming soon'. This button will lead to a 'Thank you for you order message," followed by a redirect to the home page.
 ## Manage Guitars page
 * An authorized can click on the manage products link in their dropdown menu and be taken to a page that displays their owned products
 * The authorized user can update and delete their existing products
