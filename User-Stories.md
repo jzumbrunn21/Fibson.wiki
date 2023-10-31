@@ -26,7 +26,7 @@
 * A user's shopping cart will display a list of their items. Each will include year, make, model, price, and an image. 
 * The user can adjust how many of each product they would like
 * A user can remove a guitar from their shopping cart
-* Finally a checkout button should display 'Feature coming soon'. This button will lead to a 'Thank you for you order message," followed by a redirect to the home page.
+* Finally a checkout button. This button will lead to a 'Thank you for you order message," followed by a redirect to the home page.
 ## Manage Guitars page
 * An authorized can click on the manage products link in their dropdown menu and be taken to a page that displays their owned products
 * The authorized user can update and delete their existing products
