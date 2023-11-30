@@ -21,6 +21,10 @@
 * The guitar detail page will display the guitars images using a carousel 
 * Price, year, title, make, model, and 'add to cart' will be displayed immediately to the right of the guitar images.
 * Below all of this, there will be a description section.
+## Review a guitar
+* An authorized user can create, edit, and delete a review on a guitar's detail page.
+* The user should see that review after submission without a page refresh.
+* A user cannot review their own guitars.
 ## Shopping cart
 * An authorized user can add a product to the shopping cart with a click of the 'add to cart' button in a guitar's detail page
 * A user's shopping cart will display a list of their items. Each will include year, make, model, price, and an image. 
